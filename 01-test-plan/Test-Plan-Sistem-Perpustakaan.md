@@ -7,7 +7,7 @@
 |---|---|
 | Nama Aplikasi | Sistem Informasi Perpustakaan |
 | Jenis Aplikasi | Aplikasi berbasis web |
-| Framework | Laravel |
+| Framework | Laravel 8 |
 | Lingkungan Pengujian | Lokal |
 | Alamat Aplikasi | http://127.0.0.1:8000 |
 | Tanggal Pengujian | 27 November 2026 |
@@ -145,6 +145,16 @@ Pengujian dinyatakan berhasil apabila:
 - Stok buku tidak berubah sesuai transaksi.
 - Pengguna dapat mengakses halaman yang bukan haknya.
 - Fitur utama tidak dapat digunakan.
+
+**Conditional Go (Siap dengan Syarat):**
+
+- Fitur utama aplikasi dapat berjalan.
+- Tidak terdapat defect kritis yang menghambat penggunaan.
+- Pengujian integrasi dan UAT telah memenuhi kriteria.
+- Masih terdapat aspek yang perlu ditingkatkan, tetapi tidak menghambat penggunaan utama aplikasi.
+- Terdapat rencana tindak lanjut untuk menyelesaikan kekurangan yang ditemukan.
+
+Berdasarkan hasil evaluasi proyek, aplikasi memperoleh keputusan Conditional Go karena rata-rata waktu respons sebesar 2,363 detik belum memenuhi target kurang dari 2 detik.
 
 Keputusan akhir Go/No-Go harus ditetapkan setelah hasil pengujian dan bukti pendukung diperiksa.
 

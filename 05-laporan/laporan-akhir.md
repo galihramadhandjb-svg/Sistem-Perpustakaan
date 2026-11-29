@@ -118,6 +118,22 @@ Hasil pengujian ulang menunjukkan bahwa ketiga defect berhasil diperbaiki dan se
 
 Dengan demikian, nilai Defect Removal Efficiency (DRE) berdasarkan tiga defect yang ditemukan dan berhasil diperbaiki adalah 100% (3 dari 3 defect).
 
+#### 5.4 Hasil Regression Testing
+
+Setelah perbaikan defect dilakukan pada aplikasi Web V2, regression testing dilaksanakan untuk memastikan bahwa fungsi-fungsi lain tetap berjalan dengan baik.
+
+Hasil pengujian regression testing adalah sebagai berikut:
+
+| ID | Skenario Pengujian | Status |
+|---|---|---|
+| REG-01 | Memeriksa data kategori dan daftar buku. | PASS |
+| REG-02 | Memeriksa proses pengajuan peminjaman. | PASS |
+| REG-03 | Memeriksa fitur pembatalan pengajuan. | PASS |
+| REG-04 | Memeriksa tampilan gambar sampul buku. | PASS |
+| REG-05 | Memeriksa proses pengembalian buku. | PASS |
+
+Berdasarkan hasil tersebut, seluruh lima skenario regression testing berhasil memperoleh status PASS. Hal ini menunjukkan bahwa fungsi yang diuji tetap berjalan dengan baik setelah perbaikan dilakukan pada Web V2.
+
 ### 6. Evaluasi Kualitas Sistem Berdasarkan ISO/IEC 25010
 
 Evaluasi kualitas Sistem Informasi Perpustakaan dilakukan menggunakan acuan ISO/IEC 25010. Evaluasi ini bertujuan untuk mengetahui kualitas aplikasi berdasarkan karakteristik produk dan kualitas dalam penggunaan.
@@ -158,7 +174,7 @@ Analisis metrik dilakukan untuk mengetahui tingkat keberhasilan pengujian, jumla
 
 | No. | Indikator | Hasil Pengukuran | Keterangan |
 |---|---|---|---|
-| 1 | Test Pass Rate | 84,62% (11 dari 13 test case yang diuji) | 11 PASS, 1 PARTIAL, dan 1 FAIL. |
+| 1 | Test Pass Rate | 84,62% (11 dari 13 test case) | Hanya test case berstatus PASS yang dihitung sebagai berhasil. Terdapat 1 PARTIAL dan 1 FAIL. |
 | 2 | Defect Removal Efficiency (DRE) | 100% (3 dari 3 defect) | Seluruh defect berhasil diperbaiki dan diretest. |
 | 3 | Defect Density | 0,386 defect/KLOC | Dihitung dari 3 defect dan 7.782 baris kode. |
 | 4 | Code Coverage | Belum diukur | Belum menggunakan Xdebug atau PCOV. |
@@ -204,7 +220,7 @@ Keputusan ini diambil karena sebagian besar fungsi utama sistem telah berjalan d
 
 Namun, rata-rata waktu respons aplikasi masih sebesar 2,363 detik, sehingga belum memenuhi target kurang dari 2 detik. Sementara itu, pengujian usability telah dilaksanakan dengan hasil PASS, yaitu seluruh peserta berhasil menyelesaikan tugas tanpa bantuan dalam waktu kurang dari 2 menit.
 
-Oleh karena itu, sistem dapat melanjutkan tahap persiapan implementasi, tetapi penerapan secara penuh perlu mempertimbangkan penyelesaian kekurangan tersebut.
+Oleh karena itu, sistem dapat melanjutkan tahap persiapan implementasi. Namun, sebelum penerapan secara penuh, perlu dilakukan optimasi performa agar rata-rata waktu respons aplikasi mencapai target kurang dari 2 detik. Setelah optimasi dilakukan, pengujian ulang perlu dilaksanakan untuk memastikan target tersebut terpenuhi. Namun, sebelum penerapan secara penuh, perlu dilakukan optimasi performa agar rata-rata waktu respons aplikasi mencapai target kurang dari 2 detik. Setelah optimasi dilakukan, pengujian ulang perlu dilaksanakan untuk memastikan target tersebut terpenuhi. Syarat utama sebelum penerapan secara penuh adalah melakukan optimasi performa agar rata-rata waktu respons aplikasi mencapai target kurang dari 2 detik, kemudian melakukan pengujian ulang untuk memastikan target tersebut terpenuhi. Tetapi penerapan secara penuh perlu mempertimbangkan penyelesaian kekurangan tersebut.
 
 #### 8.2 Rencana Tindak Lanjut
 
@@ -213,7 +229,7 @@ Beberapa tindakan yang perlu dilakukan sebelum penerapan sistem secara penuh ada
 1. Melakukan optimasi performa aplikasi.
 2. Mempertahankan kualitas usability aplikasi dan melakukan evaluasi secara berkala berdasarkan masukan pengguna.
 3. Melakukan pengujian ulang terhadap performa setelah optimasi.
-4. Memastikan seluruh fungsi utama tetap berjalan melalui regression testing.
+4. Memastikan seluruh fungsi utama tetap berjalan melalui regression testing secara berkala, terutama setelah dilakukan perubahan atau perbaikan sistem.
 5. Menyiapkan pencadangan data dan prosedur rollback.
 6. Memberikan panduan dan pelatihan kepada pengguna sistem.
 
@@ -237,7 +253,7 @@ Dokumen pendukung proyek disimpan dalam folder berikut:
 |---|---|
 | 01-test-plan | Rencana pengujian sistem |
 | 02-test-case | Skenario dan hasil pengujian |
-| 03-evidence | Bukti screenshot pengujian |
+| 03-evidence | Bukti screenshot pengujian INT, SYS, UAT, dan Regression Testing (REG-01 sampai REG-05) |
 | 04-defect-log | Daftar defect dan hasil retesting |
 | 05-laporan | Laporan akhir, laporan kesiapan implementasi, dan panduan penggunaan |
 | 06-metrik | KPI Dashboard dan Quality Checklist |

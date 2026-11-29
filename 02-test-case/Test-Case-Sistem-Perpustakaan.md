@@ -41,6 +41,19 @@ System Testing dilakukan untuk menguji aplikasi secara keseluruhan guna memastik
 | SYS-04 | Menguji usability atau kemudahan penggunaan aplikasi | 3 dari 3 pengguna berhasil mengajukan peminjaman tanpa bantuan dalam waktu kurang dari 2 menit | PASS |
 | SYS-05 | Menguji tampilan gambar sampul buku pada katalog | Gambar sampul buku dapat ditampilkan dengan baik | FAIL (DEF-003) |
 
+**Catatan Hasil Pengujian SYS-03:**
+
+Berdasarkan pengukuran terhadap 10 sampel waktu respons, diperoleh rata-rata waktu respons sebesar 2,363 detik. Hasil tersebut belum memenuhi target kurang dari 2 detik. Sementara itu, waktu respons terbesar adalah 2,47 detik dan masih memenuhi target P95 kurang dari 3 detik. Oleh karena itu, status pengujian SYS-03 adalah PARTIAL.
+
+**Catatan Hasil Pengujian SYS-04:**
+
+Pengujian usability dilakukan terhadap 3 pengguna yang bukan anggota tim pengembang dan belum pernah menggunakan aplikasi sebelumnya. Hasil pengujian menunjukkan bahwa seluruh pengguna (3 dari 3 pengguna) berhasil mengajukan peminjaman buku tanpa bantuan dalam waktu kurang dari 2 menit. Dengan demikian, pengujian SYS-04 memperoleh status PASS.
+
+**Catatan Hasil Pengujian SYS-05:**
+
+Pada pengujian versi V1, gambar sampul buku tidak tampil dengan baik pada katalog sehingga pengujian memperoleh status FAIL dengan kode defect DEF-003. Setelah dilakukan perbaikan pada versi V2, gambar sampul buku berhasil ditampilkan dan pengujian ulang memperoleh status PASS.
+
+
 ## 4. User Acceptance Testing (UAT)
 
 User Acceptance Testing dilakukan untuk memastikan aplikasi Sistem Informasi Perpustakaan telah memenuhi kebutuhan pengguna dan dapat digunakan sesuai tujuan pengembangannya.
@@ -73,7 +86,25 @@ User Acceptance Testing dilakukan untuk memastikan aplikasi Sistem Informasi Per
 | UAT-02 | Melihat katalog buku | Sesuai harapan | PASS |
 | UAT-03 | Pengajuan peminjaman buku | Sesuai harapan | PASS |
 
-## 5. Kesimpulan
+**Catatan:** Seluruh skenario UAT telah diuji dan memperoleh status PASS. Pengujian mencakup login pengguna, melihat katalog buku, dan pengajuan peminjaman buku. Bukti pengujian tersedia pada folder `03-evidence`.
 
-Dokumentasi test case ini mencakup Integration Testing (INT), System Testing (SYS), dan User Acceptance Testing (UAT). Hasil pengujian digunakan sebagai dasar evaluasi kualitas aplikasi Sistem Informasi Perpustakaan serta sebagai acuan perbaikan pada versi berikutnya.
+## 5. Rekapitulasi Hasil Pengujian
 
+| Jenis Pengujian | Jumlah Test Case | PASS | PARTIAL | FAIL |
+|---|---:|---:|---:|---:|
+| Integration Testing (INT) | 5 | 5 | 0 | 0 |
+| System Testing (SYS) | 5 | 3 | 1 | 1 |
+| User Acceptance Testing (UAT) | 3 | 3 | 0 | 0 |
+| **Total** | **13** | **11** | **1** | **1** |
+
+**Catatan:** Rekapitulasi ini menunjukkan hasil pengujian versi V1. Pada versi V2, defect DEF-003 telah diperbaiki dan berhasil melewati pengujian ulang.
+
+## 6. Kesimpulan
+
+Berdasarkan hasil pengujian, Sistem Informasi Perpustakaan telah melalui Integration Testing (INT), System Testing (SYS), dan User Acceptance Testing (UAT). Pada versi V1, sebanyak 11 dari 13 test case memperoleh status PASS, 1 PARTIAL, dan 1 FAIL.
+
+Hasil pengujian menunjukkan bahwa sebagian besar fungsi utama aplikasi telah berjalan sesuai harapan. Namun, masih terdapat kekurangan pada aspek waktu respons rata-rata dan tampilan gambar sampul buku. Defect pada tampilan gambar sampul buku telah diperbaiki pada versi V2 dan berhasil melewati pengujian ulang.
+
+Pengujian usability juga menunjukkan hasil yang baik, yaitu 3 dari 3 pengguna berhasil mengajukan peminjaman tanpa bantuan dalam waktu kurang dari 2 menit.
+
+Dengan demikian, dokumentasi test case ini menjadi dasar evaluasi kualitas aplikasi dan bukti pelaksanaan pengujian sebelum aplikasi diterapkan.

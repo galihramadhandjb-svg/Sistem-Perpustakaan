@@ -25,14 +25,15 @@ Berdasarkan analisis tersebut, perbaikan dilakukan pada bagian sistem yang berka
 
 Regression Testing bertujuan memastikan bahwa perbaikan yang dilakukan pada Web V2 tidak mengganggu fungsi lain yang sebelumnya telah berjalan dengan baik.
 
-Berikut adalah daftar skenario yang perlu digunakan dalam pengujian regresi:
+Berikut adalah daftar skenario regression testing yang telah dilaksanakan pada aplikasi Web V2:
 
-ID	Skenario Pengujian	Tujuan Pengujian	Status
-REG-01	Memeriksa data kategori dan daftar buku.	Memastikan data buku tetap dapat ditampilkan.	PASS
-REG-02	Memeriksa proses pengajuan peminjaman.	Memastikan pengajuan peminjaman tetap berjalan.	PASS
-REG-03	Memeriksa fitur pembatalan pengajuan.	Memastikan pengajuan dapat dibatalkan.	PASS
-REG-04	Memeriksa tampilan gambar sampul buku.	Memastikan gambar sampul tampil pada katalog.	PASS
-REG-05	Memeriksa proses pengembalian buku.	Memastikan fungsi pengembalian tetap berjalan.	PASS
+| ID | Skenario Pengujian | Tujuan Pengujian | Status |
+|---|---|---|---|
+| REG-01 | Memeriksa data kategori dan daftar buku. | Memastikan data buku tetap dapat ditampilkan. | PASS |
+| REG-02 | Memeriksa proses pengajuan peminjaman. | Memastikan pengajuan peminjaman tetap berjalan. | PASS |
+| REG-03 | Memeriksa fitur pembatalan pengajuan. | Memastikan pengajuan dapat dibatalkan. | PASS |
+| REG-04 | Memeriksa tampilan gambar sampul buku. | Memastikan gambar sampul tampil pada katalog. | PASS |
+| REG-05 | Memeriksa proses pengembalian buku. | Memastikan fungsi pengembalian tetap berjalan. | PASS |
 
 ### 4. Perbandingan Web V1 dan Web V2
 
@@ -43,9 +44,9 @@ Perbandingan dilakukan untuk mengetahui perubahan kondisi sistem sebelum dan ses
 | Data kategori religi dan biografi | Belum memiliki data buku. | Sudah memiliki data buku. |
 | Pembatalan pengajuan peminjaman | Belum dapat dibatalkan. | Sudah dapat dibatalkan. |
 | Gambar sampul buku | Tidak tampil pada daftar buku dan katalog. | Sudah dapat ditampilkan. |
-| Status DEF-001 | OPEN | CLOSED |
-| Status DEF-002 | OPEN | CLOSED |
-| Status DEF-003 | OPEN | CLOSED |
+| Status DEF-001 | FAIL | CLOSED |
+| Status DEF-002 | FAIL | CLOSED |
+| Status DEF-003 | FAIL | CLOSED |
 
 Berdasarkan hasil retesting, ketiga defect yang ditemukan pada Web V1 berhasil diperbaiki pada Web V2.
 
@@ -61,7 +62,12 @@ Traceability Chain digunakan untuk menghubungkan kebutuhan sistem, test case, de
 
 Traceability Chain tersebut menunjukkan hubungan antara masalah yang ditemukan, proses perbaikan, dan hasil pengujian ulang.
 
+**Catatan:** Seluruh hasil retesting pada Web V2 menunjukkan status PASS. Ketiga defect (DEF-001, DEF-002, dan DEF-003) telah berhasil diperbaiki dan dinyatakan CLOSED.
+
 ### 6. Kesimpulan
 
-Berdasarkan hasil pengujian regresi pada Web V2, seluruh lima skenario pengujian berhasil dengan status PASS. Hal ini menunjukkan bahwa fungsi yang diperiksa tetap berjalan dengan baik setelah perbaikan dilakukan.
-Selain itu, hasil retesting menunjukkan bahwa ketiga defect yang ditemukan pada Web V1 berhasil diperbaiki pada Web V2 dan seluruhnya berstatus CLOSED. Dengan demikian, perbaikan yang dilakukan telah menunjukkan hasil yang baik berdasarkan skenario pengujian yang dilaksanakan.
+Berdasarkan hasil regression testing pada aplikasi Web V2, seluruh lima skenario pengujian, yaitu REG-01 sampai REG-05, berhasil memperoleh status PASS. Hal ini menunjukkan bahwa fungsi-fungsi yang diuji tetap berjalan dengan baik setelah perbaikan dilakukan.
+
+Selain itu, hasil retesting menunjukkan bahwa ketiga defect yang ditemukan pada Web V1, yaitu DEF-001, DEF-002, dan DEF-003, telah berhasil diperbaiki pada Web V2 dan seluruhnya berstatus CLOSED.
+
+Dengan demikian, perbaikan yang dilakukan telah berhasil berdasarkan hasil pengujian ulang dan regression testing yang telah dilaksanakan.

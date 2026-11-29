@@ -23,7 +23,7 @@ Dokumen ini digunakan untuk mencatat defect, proses perbaikan, dan hasil penguji
 - Penanggung jawab: Galih
 - Terkait: TC-12
 - Perbaikan: Dilakukan pada V2.
-- Status: Fixed.
+- Status: Fixed dan berhasil melewati retest (CLOSED).
 
 **DEF-002 – Pengajuan peminjaman tidak dapat dibatalkan**
 - Versi ditemukan: V1
@@ -31,7 +31,7 @@ Dokumen ini digunakan untuk mencatat defect, proses perbaikan, dan hasil penguji
 - Penanggung jawab: Galih
 - Terkait: TC-13
 - Perbaikan: Dilakukan pada V2.
-- Status: Fixed.
+- Status: Fixed dan berhasil melewati retest (CLOSED).
 
 **DEF-003 – Gambar sampul buku tidak tampil**
 - Versi ditemukan: V1
@@ -39,7 +39,7 @@ Dokumen ini digunakan untuk mencatat defect, proses perbaikan, dan hasil penguji
 - Penanggung jawab: Galih
 - Terkait: TC-14
 - Perbaikan: Dilakukan pada V2.
-- Status: Fixed.
+- Status: Fixed dan berhasil melewati retest (CLOSED).
 
 ### 4. Ringkasan Defect
 
@@ -50,6 +50,7 @@ Dokumen ini digunakan untuk mencatat defect, proses perbaikan, dan hasil penguji
 | Defect severity Low | 1 |
 | Defect severity High | 0 |
 | Defect yang sudah diperbaiki | 3 |
+| Defect yang berhasil melewati retest | 3 |
 
 ### 5. Keterangan Status
 
