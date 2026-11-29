@@ -77,6 +77,14 @@ Dokumentasi proyek disusun dalam beberapa folder berikut:
 
 Bukti pengujian Integration Testing (INT), System Testing (SYS), dan User Acceptance Testing (UAT) disimpan dalam folder `03-evidence/`.
 
+Bukti Regression Testing (REG-01 sampai REG-05) juga tersedia pada folder `03-evidence/REGRESSION-TESTING/`.
+
+Panduan penggunaan aplikasi tersedia pada:
+
+`05-laporan/user-guide.md`
+
+Bukti pengujian Integration Testing (INT), System Testing (SYS), dan User Acceptance Testing (UAT) disimpan dalam folder `03-evidence/`.
+
 Panduan penggunaan aplikasi tersedia pada:
 
 `05-laporan/user-guide.md`
