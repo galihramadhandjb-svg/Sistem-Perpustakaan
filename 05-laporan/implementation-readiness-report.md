@@ -9,7 +9,7 @@ Kriteria Go/No-Go digunakan untuk menentukan apakah Sistem Informasi Perpustakaa
 |---|---|---|---|
 | 1 | Pengujian fungsional | Seluruh fungsi utama berjalan sesuai kebutuhan | Hasil System Testing |
 | 2 | Pengujian integrasi | Minimal 90% skenario integrasi berhasil | Hasil Integration Testing |
-| 3 | Performa sistem | Rata-rata waktu respons dan p95 kurang dari 3 detik | Hasil Performance Testing |
+| 3 | Performa sistem | Rata-rata waktu respons kurang dari 2 detik dan P95 kurang dari 3 detik | Hasil Performance Testing |
 | 4 | Keamanan sistem | Seluruh skenario akses tanpa izin berhasil ditolak | Hasil Security Testing |
 | 5 | Kemudahan penggunaan | Minimal 90% tugas pengguna berhasil diselesaikan | Hasil Usability Testing |
 | 6 | Penerimaan pengguna | Minimal 90% kriteria penerimaan terpenuhi | Hasil User Acceptance Testing |
@@ -22,20 +22,22 @@ Apabila masih terdapat kekurangan yang tidak bersifat kritis, penerapan dapat di
 
 ### 3. Keputusan Implementasi
 
-Berdasarkan hasil pengujian sementara, keputusan implementasi Sistem Informasi Perpustakaan adalah **Conditional Go**.
+Berdasarkan hasil pengujian yang telah dilakukan, keputusan implementasi Sistem Informasi Perpustakaan adalah **Conditional Go**.
 
-Keputusan ini diambil karena sebagian pengujian masih perlu dievaluasi, khususnya pada aspek performa sistem. Hasil pengujian menunjukkan rata-rata waktu respons sebesar 4,306 detik dan p95 sebesar 6,73 detik, sedangkan target yang ditetapkan adalah kurang dari 3 detik.
+Keputusan ini diambil karena sebagian besar pengujian telah dilaksanakan, tetapi aspek performa sistem belum sepenuhnya memenuhi target yang ditentukan.
+
+Hasil pengujian menunjukkan rata-rata waktu respons sebesar **2,363 detik**, sedangkan targetnya kurang dari 2 detik. Sementara itu, nilai terbesar dari 10 sampel sebesar **2,47 detik**, sehingga telah memenuhi target kurang dari 3 detik.
 
 Sebelum sistem diterapkan secara penuh, perlu dilakukan beberapa tindakan perbaikan, yaitu:
 
-1. Melakukan evaluasi terhadap penyebab lambatnya waktu respons sistem.
-2. Mengoptimalkan proses dan fungsi yang membutuhkan waktu pemrosesan lama.
+1. Melakukan evaluasi terhadap penyebab belum tercapainya target rata-rata waktu respons.
+2. Mengoptimalkan proses pemuatan halaman, query database, dan pemrosesan data.
 3. Melakukan pengujian ulang terhadap performa sistem setelah perbaikan.
 4. Memastikan seluruh fungsi utama dan aspek keamanan berjalan dengan baik.
 
 **Alasan Pemilihan Conditional Go:**
 
-Sistem dapat dilanjutkan ke tahap persiapan implementasi, tetapi peluncuran secara penuh harus menunggu sampai masalah performa diperbaiki dan kriteria penting lainnya dinyatakan memenuhi target.
+Sistem dapat dilanjutkan ke tahap persiapan implementasi, tetapi peluncuran secara penuh perlu menunggu sampai target rata-rata waktu respons tercapai dan seluruh kriteria penting lainnya dinyatakan memenuhi target.
 
 ### 4. Strategi Peralihan Sistem
 
@@ -131,10 +133,10 @@ Go-Live Checklist digunakan untuk memeriksa kesiapan Sistem Informasi Perpustaka
 
 ### 8. Kesimpulan Kesiapan Implementasi
 
-Berdasarkan hasil pengujian dan pemeriksaan kesiapan implementasi, Sistem Informasi Perpustakaan memperoleh keputusan sementara **Conditional Go**.
+Berdasarkan hasil pengujian dan pemeriksaan kesiapan implementasi, Sistem Informasi Perpustakaan memperoleh keputusan **Conditional Go**.
 
-Keputusan tersebut diambil karena sebagian besar persiapan telah dilakukan, tetapi pengujian performa belum memenuhi target yang ditentukan.
+Keputusan tersebut diambil karena sebagian besar persiapan implementasi telah dilakukan, tetapi pengujian performa belum sepenuhnya memenuhi target yang ditentukan.
 
-Hasil pengujian menunjukkan rata-rata waktu respons sebesar 4,306 detik dan nilai maksimum dari 10 sampel sebesar 6,73 detik. Sementara itu, target yang ditetapkan adalah rata-rata kurang dari 2 detik dan nilai maksimum kurang dari 3 detik.
+Hasil pengujian menunjukkan rata-rata waktu respons sebesar **2,363 detik**, sedangkan target yang ditetapkan kurang dari 2 detik. Sementara itu, nilai terbesar dari 10 sampel sebesar **2,47 detik** telah memenuhi target kurang dari 3 detik.
 
-Oleh karena itu, diperlukan perbaikan performa dan pengujian ulang sebelum sistem diterapkan secara penuh.
+Oleh karena itu, diperlukan optimasi terhadap performa aplikasi, khususnya pada rata-rata waktu respons, serta pengujian ulang setelah perbaikan sebelum sistem diterapkan secara penuh.

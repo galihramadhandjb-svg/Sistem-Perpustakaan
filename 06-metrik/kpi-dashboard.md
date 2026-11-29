@@ -41,19 +41,21 @@ Tabel berikut digunakan untuk mencatat hasil pengukuran kinerja Sistem Informasi
 | 3 | Defect Density | 0,386 defect/KLOC (3 defect / 7,782 KLOC) | Dihitung berdasarkan 3 defect yang ditemukan dan 7.782 baris kode PHP |
 | 4 | Code Coverage | Belum diukur | Terdapat 21 pengujian otomatis yang PASS, tetapi ekstensi Xdebug/PCOV belum tersedia sehingga persentase Code Coverage belum dapat dihitung |
 | 5 | Requirement Coverage | Belum dihitung | Terdapat 6 fitur utama yang telah diidentifikasi. Pemetaan seluruh kebutuhan terhadap test case masih perlu diverifikasi |
-| 6 | Average Response Time | 4,306 detik | Tidak memenuhi target kurang dari 2 detik |
-| 7 | P95 Response Time | 6,73 detik (nilai terbesar dari 10 sampel) | Tidak memenuhi target kurang dari 3 detik |
-| 8 | Availability / Reliability | Belum tersedia data pengukuran | Belum diukur |
+| 6 | Average Response Time | 2,363 detik | Belum memenuhi target kurang dari 2 detik |
+| 7 | P95 Response Time | 2,47 detik | Memenuhi target kurang dari 3 detik |
+| 8 | Availability/Reliability | Belum diukur secara kuantitatif | Aplikasi dapat dibuka dan berjalan normal selama pengujian, tetapi persentase uptime dan tingkat ketersediaan belum dicatat |
 
 ### 5. Evaluasi Hasil KPI
 
-Berdasarkan hasil pengukuran sementara, aspek performa Sistem Informasi Perpustakaan belum mencapai target yang telah ditentukan.
+Berdasarkan hasil pengukuran KPI, aspek performa Sistem Informasi Perpustakaan menunjukkan hasil yang cukup baik, meskipun belum seluruh target tercapai.
 
-Rata-rata waktu respons aplikasi sebesar 4,306 detik, sedangkan targetnya kurang dari 2 detik. Nilai terbesar dari 10 sampel sebesar 6,73 detik, sedangkan targetnya kurang dari 3 detik.
+Rata-rata waktu respons aplikasi sebesar **2,363 detik**, sedangkan target yang ditentukan adalah kurang dari 2 detik. Dengan demikian, indikator Average Response Time belum memenuhi target.
 
-Sementara itu, indikator lainnya masih memerlukan data tambahan dari hasil pengujian dan pencatatan defect agar dapat dihitung secara akurat.
+Sementara itu, nilai terbesar dari 10 sampel pengujian sebesar **2,47 detik**, sedangkan target yang ditentukan adalah kurang dari 3 detik. Dengan demikian, indikator P95 Response Time memenuhi target pengujian.
 
-Oleh karena itu, diperlukan pengumpulan data pengujian secara lengkap sebelum evaluasi KPI akhir dilakukan.
+Indikator lainnya, seperti Availability/Reliability dan Code Coverage, masih memerlukan pengukuran atau data tambahan agar dapat dievaluasi secara kuantitatif.
+
+Oleh karena itu, diperlukan perbaikan pada waktu respons aplikasi serta pengumpulan data tambahan untuk memastikan seluruh aspek kualitas sistem dapat dievaluasi secara menyeluruh.
 
 ### 6. Analisis Pareto
 
@@ -85,9 +87,18 @@ Persentase = (Jumlah defect kategori / Total defect) × 100%
 
 #### 6.4 Hasil Analisis
 
-Berdasarkan hasil perhitungan, terdapat tiga kategori masalah dengan jumlah defect yang sama, yaitu masing-masing satu defect atau 33,33%.
+Analisis Pareto dilakukan untuk mengetahui jenis defect yang ditemukan selama pengujian Sistem Informasi Perpustakaan. Terdapat tiga defect yang berhasil diidentifikasi pada V1.
 
-Tidak terdapat satu kategori masalah yang lebih dominan dibandingkan kategori lainnya. Oleh karena itu, ketiga kategori defect perlu mendapatkan perhatian dalam proses evaluasi sistem.
+| No. | Jenis Defect | Jumlah | Persentase | Persentase Kumulatif |
+|---|---|---:|---:|---:|
+| 1 | Kategori religi dan biografi tidak memiliki data buku | 1 | 33,33% | 33,33% |
+| 2 | Pengajuan peminjaman tidak dapat dibatalkan | 1 | 33,33% | 66,67% |
+| 3 | Gambar sampul buku tidak tampil | 1 | 33,33% | 100% |
+| **Total** | | **3** | **100%** | **100%** |
+
+Berdasarkan hasil analisis, ketiga jenis defect memiliki jumlah yang sama, yaitu masing-masing satu defect. Tidak terdapat satu jenis defect yang mendominasi permasalahan sistem.
+
+Seluruh defect tersebut telah diperbaiki pada V2 dan berhasil melewati pengujian ulang (retest).
 
 Seluruh defect telah diperbaiki pada aplikasi Web V2 dan berhasil melalui pengujian ulang.
 
@@ -97,68 +108,53 @@ Hasil Analisis Pareto menunjukkan bahwa defect pada Sistem Informasi Perpustakaa
 
 ### 7. Analisis 5 Whys
 
-#### 7.1 Tujuan
+#### 7.1 Tujuan Analisis
 
-Analisis 5 Whys digunakan untuk mencari akar penyebab dari masalah yang ditemukan selama pengujian Sistem Informasi Perpustakaan. Analisis dilakukan terhadap tiga defect yang ditemukan pada aplikasi Web V1.
+Analisis 5 Whys dilakukan untuk mengidentifikasi kemungkinan akar penyebab dari defect yang ditemukan selama pengujian Sistem Informasi Perpustakaan. Analisis ini dilakukan dengan menelusuri penyebab masalah melalui lima pertanyaan mengapa (Why).
 
-#### 7.2 Analisis DEF-001
+#### 7.2 Analisis DEF-001: Kategori Religi dan Biografi Tidak Memiliki Data Buku
 
-**Masalah:** Kategori religi dan biografi tidak memiliki data buku.
+| Tahapan | Analisis |
+|---|---|
+| Why 1 | Mengapa kategori religi dan biografi tidak menampilkan buku? Karena tidak terdapat data buku yang sesuai pada kategori tersebut. |
+| Why 2 | Mengapa tidak terdapat data buku yang sesuai? Karena data buku untuk kategori tersebut belum tersedia atau belum terhubung dengan benar. |
+| Why 3 | Mengapa data belum tersedia atau belum terhubung? Karena pengelolaan data kategori dan buku belum sepenuhnya diperiksa. |
+| Why 4 | Mengapa belum diperiksa secara menyeluruh? Karena pengujian data pada setiap kategori belum dilakukan secara lengkap. |
+| Why 5 | Mengapa pengujian belum dilakukan secara lengkap? Karena validasi data katalog belum menjadi bagian pemeriksaan yang menyeluruh. |
 
-1. Mengapa kategori religi dan biografi tidak memiliki data buku?  
-   Karena data buku pada kedua kategori tersebut tidak tersedia.
-2. Mengapa data buku tidak tersedia?  
-   Karena data buku belum dimasukkan atau belum terhubung dengan kategori tersebut.
-3. Mengapa data buku belum terhubung?  
-   Karena pengelolaan data kategori dan buku belum berjalan sesuai kebutuhan.
-4. Mengapa pengelolaan data belum berjalan sesuai kebutuhan?  
-   Karena proses pemeriksaan kelengkapan data belum optimal.
-5. Mengapa pemeriksaan kelengkapan data belum optimal?  
-   Karena belum ada pemeriksaan menyeluruh terhadap data setiap kategori sebelum sistem diuji.
+**Kemungkinan akar penyebab:** Validasi dan pemeriksaan keterhubungan data buku dengan kategori belum dilakukan secara menyeluruh.
 
-**Akar penyebab sementara:** Pemeriksaan kelengkapan dan keterhubungan data buku dengan kategori belum dilakukan secara menyeluruh.
+#### 7.3 Analisis DEF-002: Pengajuan Peminjaman Tidak Dapat Dibatalkan
 
-#### 7.3 Analisis DEF-002
+| Tahapan | Analisis |
+|---|---|
+| Why 1 | Mengapa pengajuan peminjaman tidak dapat dibatalkan? Karena sistem belum menyediakan proses pembatalan yang berjalan sesuai kebutuhan. |
+| Why 2 | Mengapa proses pembatalan belum berjalan? Karena fungsi pembatalan belum bekerja sebagaimana mestinya. |
+| Why 3 | Mengapa fungsi tersebut belum bekerja? Karena alur pembatalan belum berjalan dengan benar pada aplikasi V1. |
+| Why 4 | Mengapa alur pembatalan belum diketahui sebelumnya? Karena skenario pembatalan belum diperiksa secara menyeluruh. |
+| Why 5 | Mengapa skenario tersebut belum diperiksa? Karena pengujian alur alternatif peminjaman belum mencakup seluruh kondisi yang diperlukan. |
 
-**Masalah:** Pengajuan peminjaman yang sudah dilakukan tidak dapat dibatalkan.
+**Kemungkinan akar penyebab:** Pengujian terhadap alur alternatif pembatalan peminjaman belum dilakukan secara menyeluruh.
 
-1. Mengapa pengajuan peminjaman tidak dapat dibatalkan?  
-   Karena fungsi pembatalan pengajuan belum berjalan.
-2. Mengapa fungsi pembatalan belum berjalan?  
-   Karena proses pembatalan belum ditangani dengan benar oleh sistem.
-3. Mengapa proses pembatalan belum ditangani dengan benar?  
-   Karena alur pembatalan belum berjalan sesuai kebutuhan pengguna.
-4. Mengapa alur pembatalan belum sesuai kebutuhan?  
-   Karena pengujian terhadap proses pembatalan belum mencakup seluruh kondisi yang diperlukan.
-5. Mengapa pengujian belum mencakup seluruh kondisi?  
-   Karena skenario pengujian pembatalan belum dirancang secara menyeluruh.
+#### 7.4 Analisis DEF-003: Gambar Sampul Buku Tidak Tampil
 
-**Akar penyebab sementara:** Skenario pengujian dan pemeriksaan alur pembatalan peminjaman belum menyeluruh.
+| Tahapan | Analisis |
+|---|---|
+| Why 1 | Mengapa gambar sampul buku tidak tampil? Karena gambar tidak berhasil ditampilkan pada halaman katalog. |
+| Why 2 | Mengapa gambar tidak berhasil ditampilkan? Karena pemanggilan atau lokasi file gambar belum berjalan dengan benar. |
+| Why 3 | Mengapa pemanggilan gambar belum berjalan dengan benar? Karena pengaturan penyimpanan atau referensi gambar perlu diperiksa. |
+| Why 4 | Mengapa pengaturan tersebut belum diketahui sebelumnya? Karena tampilan gambar belum diperiksa pada seluruh bagian katalog. |
+| Why 5 | Mengapa pemeriksaan belum menyeluruh? Karena validasi tampilan elemen gambar belum menjadi bagian pemeriksaan yang lengkap. |
 
-#### 7.4 Analisis DEF-003
-
-**Masalah:** Gambar sampul buku tidak tampil pada daftar buku dan katalog.
-
-1. Mengapa gambar sampul buku tidak tampil?  
-   Karena gambar tidak berhasil ditampilkan pada halaman daftar buku dan katalog.
-2. Mengapa gambar tidak berhasil ditampilkan?  
-   Karena pemanggilan atau lokasi gambar belum sesuai.
-3. Mengapa pemanggilan atau lokasi gambar belum sesuai?  
-   Karena pengelolaan file gambar belum berjalan dengan benar.
-4. Mengapa pengelolaan file gambar belum berjalan dengan benar?  
-   Karena pemeriksaan tampilan gambar belum dilakukan secara menyeluruh.
-5. Mengapa pemeriksaan belum dilakukan secara menyeluruh?  
-   Karena skenario pengujian tampilan gambar belum mencakup seluruh halaman yang menggunakan gambar sampul.
-
-**Akar penyebab sementara:** Pemeriksaan lokasi file dan pengujian tampilan gambar pada setiap halaman belum menyeluruh.
+**Kemungkinan akar penyebab:** Pemeriksaan konfigurasi dan validasi tampilan gambar pada katalog belum dilakukan secara menyeluruh.
 
 #### 7.5 Kesimpulan Analisis 5 Whys
 
-Berdasarkan analisis terhadap tiga defect, ditemukan beberapa kemungkinan akar penyebab, yaitu pemeriksaan kelengkapan data yang belum menyeluruh, pengujian alur pembatalan peminjaman yang belum lengkap, serta pemeriksaan tampilan gambar yang belum mencakup seluruh halaman.
+Berdasarkan analisis 5 Whys, ketiga defect memiliki kemungkinan akar penyebab yang berkaitan dengan validasi data, pemeriksaan alur proses, dan pengujian tampilan aplikasi yang belum menyeluruh.
 
-Analisis ini menjadi bahan evaluasi untuk meningkatkan kualitas Sistem Informasi Perpustakaan. Ketiga defect telah diperbaiki pada V2 dan berhasil melalui pengujian ulang.
+Hasil analisis ini merupakan dugaan akar penyebab berdasarkan gejala yang ditemukan selama pengujian, bukan hasil pembuktian teknis terhadap seluruh kode program.
 
-**Catatan:** Akar penyebab di atas merupakan analisis sementara berdasarkan gejala defect. Sesuaikan dengan penyebab teknis sebenarnya jika sudah diketahui dari kode atau proses perbaikannya.
+Seluruh defect telah diperbaiki pada aplikasi Web V2 dan berhasil melewati pengujian ulang (retest) dengan status CLOSED.
 
 ### 8. Rekomendasi Perbaikan
 
@@ -175,6 +171,26 @@ Berdasarkan hasil pengujian, Analisis Pareto, dan Analisis 5 Whys, terdapat bebe
 
 Berdasarkan hasil evaluasi, tiga defect yang ditemukan pada aplikasi Web V1 telah berhasil diperbaiki pada aplikasi Web V2 dan dinyatakan lolos pengujian ulang.
 
-Namun, hasil pengujian performa masih belum memenuhi target yang ditetapkan. Rata-rata waktu respons sebesar 4,306 detik dan p95 sebesar 6,73 detik masih berada di atas target. Oleh karena itu, optimasi performa menjadi prioritas perbaikan berikutnya.
+Hasil pengujian performa menunjukkan bahwa rata-rata waktu respons aplikasi sebesar 2,363 detik masih belum memenuhi target kurang dari 2 detik. Sementara itu, nilai terbesar dari 10 sampel sebesar 2,47 detik telah memenuhi target kurang dari 3 detik.
+
+Oleh karena itu, optimasi performa aplikasi, khususnya pada waktu respons rata-rata, menjadi prioritas perbaikan berikutnya.
 
 Rekomendasi ini diharapkan dapat meningkatkan kualitas, keandalan, dan kenyamanan penggunaan Sistem Informasi Perpustakaan.
+### 8.2 Rekomendasi Perbaikan
+
+Berdasarkan hasil pengukuran dan evaluasi KPI, terdapat beberapa rekomendasi perbaikan untuk meningkatkan kualitas Sistem Informasi Perpustakaan, yaitu:
+
+1. **Peningkatan Performa Aplikasi**  
+   Melakukan optimasi pada proses pemuatan halaman, query database, dan pemrosesan data agar rata-rata waktu respons dapat mencapai target kurang dari 2 detik.
+
+2. **Mempertahankan Performa Respons**  
+   Mempertahankan hasil pengujian waktu respons terbesar sebesar 2,47 detik agar tetap berada di bawah target 3 detik.
+
+3. **Peningkatan Pengukuran Kualitas Sistem**  
+   Melengkapi pengukuran Availability/Reliability dan Code Coverage agar kualitas sistem dapat dinilai secara lebih akurat.
+
+4. **Pengujian Ulang Setelah Perbaikan**  
+   Melakukan pengujian ulang terhadap fitur yang mengalami perbaikan untuk memastikan tidak muncul defect baru.
+
+5. **Pemantauan Kualitas Sistem**  
+   Melakukan pemantauan secara berkala terhadap performa aplikasi, fungsi sistem, dan kestabilan layanan agar sistem tetap berjalan dengan baik.

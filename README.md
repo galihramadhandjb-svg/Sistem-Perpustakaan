@@ -1,128 +1,151 @@
-<h1 align="center">Laravel 8 Perpustakaan</h1>
+# Sistem Informasi Perpustakaan
 
-## Author
+## 1. Deskripsi Proyek
 
-Laravel 8 pepustakaan dibuat oleh :
+Sistem Informasi Perpustakaan merupakan aplikasi berbasis web yang digunakan untuk membantu proses pengelolaan data buku, kategori, anggota, peminjaman, dan pengembalian buku.
 
-- Github : <a href="https://github.com/musyahya"> Musyahya </a>
-- Youtube : <a href="https://www.youtube.com/channel/UC1iCvpMssrHnUsWKEe2cOag"> Musyahya </a>
+Proyek ini dibuat sebagai bagian dari tugas mata kuliah **Testing dan Implementasi Sistem** dengan fokus pada pengujian kualitas aplikasi, pencatatan defect, perbaikan sistem, serta evaluasi kesiapan implementasi.
 
-## Fitur 
+## 2. Informasi Proyek
 
-- Autentikasi Admin, Petugas dan Peminjam
-- CRUD Kategori
-- CRUD Buku
-- CRUD Penerbit
-- CRUD Rak
-- Melakukan peminjaman buku
-- Menampilkan chart
-- Mengimplementasikan livewire
-- Menggunakan admin LTE
-- Menggunakan fakerphp
-- Dan lain-lain
+| Keterangan | Informasi |
+|---|---|
+| Nama Aplikasi | Sistem Informasi Perpustakaan |
+| Framework | Laravel 8 |
+| Bahasa Pemrograman | PHP |
+| Database | MySQL |
+| Mata Kuliah | Testing dan Implementasi Sistem |
+| Semester | V |
 
-## User
+## 3. Fitur Aplikasi
 
-**Admin**
+- Autentikasi Admin, Petugas, dan Peminjam.
+- Pengelolaan kategori buku.
+- Pengelolaan data buku.
+- Pengelolaan data penerbit.
+- Pengelolaan data rak.
+- Pengajuan peminjaman buku.
+- Pembatalan peminjaman.
+- Pengelolaan transaksi peminjaman dan pengembalian.
+- Menampilkan grafik.
 
-- email: admin@gmail.com
-- Password: 123123123
+## 4. Versi Aplikasi
 
-**Petuags**
+Proyek ini menggunakan dua versi aplikasi:
 
-- email: petugas@gmail.com
-- Password: 123123123
+- **V1:** Versi awal yang digunakan sebagai dasar pengujian dan identifikasi defect.
+- **V2:** Versi hasil perbaikan yang digunakan untuk pengujian ulang (retest) dan pemeriksaan hasil perbaikan.
 
-**Peminjam**
+## 5. Dokumentasi Pengujian
 
-- email: peminjam@gmail.com
-- Password: 123123123
+Dokumentasi proyek disusun dalam beberapa folder berikut:
 
-## Install
+| Folder/File | Keterangan |
+|---|---|
+| `01-test-plan/` | Perencanaan pengujian sistem |
+| `02-test-case/` | Dokumentasi test case |
+| `03-evidence/` | Bukti pengujian berupa screenshot |
+| `04-defect-log/` | Pencatatan defect dan hasil perbaikan |
+| `05-laporan/` | Laporan kesiapan implementasi dan panduan penggunaan |
+| `06-metrik/` | Pengukuran KPI dan evaluasi kualitas sistem |
+| `07-refleksi/` | Refleksi kegiatan pengujian |
+| `README.md` | Informasi dan panduan repository |
 
-**Clone Repository**
+### Bukti Pengujian
+
+Bukti pengujian Integration Testing (INT), System Testing (SYS), dan User Acceptance Testing (UAT) disimpan dalam folder `03-evidence/`.
+
+Panduan penggunaan aplikasi tersedia pada:
+
+`05-laporan/user-guide.md`
+
+## 6. Hasil Pengujian dan Perbaikan
+
+Selama pengujian V1 ditemukan tiga defect utama:
+
+1. Kategori religi dan biografi tidak memiliki data buku.
+2. Pengajuan peminjaman tidak dapat dibatalkan.
+3. Gambar sampul buku tidak tampil.
+
+Ketiga defect tersebut telah diperbaiki pada V2 dan berhasil melewati pengujian ulang.
+
+Pengujian performa juga dilakukan untuk mengevaluasi waktu respons aplikasi.
+
+## 7. Instalasi Aplikasi
+
+### Persyaratan
+
+- PHP
+- Composer
+- MySQL
+- XAMPP atau web server sejenis
+
+### Langkah Instalasi
+
+1. Clone repository:
 
 ```bash
-git clone https://github.com/musyahya/laravel8_perpustakaan.git
+git clone https://github.com/galihramadhandjb-svg/Sistem-Perpustakaan.git
 ```
 
-**Download zip**
+2. Masuk ke folder proyek.
 
-```bash
-extract file zip
-```
-
-## Buka di kode editor
-
-
-## Install composer
+3. Install dependency:
 
 ```bash
 composer install
 ```
 
-## Copy .Env
+4. Salin file `.env.example` menjadi `.env`.
 
-```bash
-copy .env.example menjadi .env
+5. Buat database dengan nama:
+
+```text
+perpustakaan_laravel_8
 ```
 
-## Buka Web Server
+6. Sesuaikan konfigurasi database pada file `.env`.
 
-
-## Buat database di localhost 
-
-```bash
-nama database : perpustakaan_laravel_8
-```
-
-## Setting database di .env
-
-```bash
-DB_PORT=3306
-DB_DATABASE=perpustakaan_laravel_8
-DB_USERNAME=root
-DB_PASSWORD=
-```
-
-## Generate key
+7. Generate application key:
 
 ```bash
 php artisan key:generate
 ```
 
-## Jalankan migrate dan seeder
+8. Jalankan migration dan seeder:
 
 ```bash
 php artisan migrate --seed
 ```
 
-## Buat Storage Link
+9. Buat storage link:
 
 ```bash
 php artisan storage:link
 ```
 
-## Download Asset Buku
-
-```bash
-https://drive.google.com/drive/folders/1bCEhRhFVnTiRG9YhibUz2lLwFC6SIFNW?usp=sharing
-```
-
-## Buat Folder buku di public dan copy asetnya
-
-
-## Jalankan Serve
+10. Jalankan aplikasi:
 
 ```bash
 php artisan serve
 ```
 
-## Contributing
+11. Buka aplikasi melalui browser pada alamat:
 
-Contributions, issues and feature requests di persilahkan.
-Jangan ragu untuk memeriksa halaman masalah jika Anda ingin berkontribusi. **Berhubung Project ini saya sudah selesaikan sendiri, namun banyak fitur yang kalian dapat tambahkan silahkan berkontribusi yaa!**
+```text
+http://127.0.0.1:8000
+```
 
-## License
+## 8. Repository
 
-- Copyright © 2021 Musyahya.
+Repository GitHub:
+
+https://github.com/galihramadhandjb-svg/Sistem-Perpustakaan
+
+## 9. Sumber Aplikasi
+
+Aplikasi awal dikembangkan berdasarkan repository milik Musyahya:
+
+https://github.com/musyahya/laravel8_perpustakaan
+
+Kredit diberikan kepada pengembang asli atas aplikasi dasar yang digunakan dalam proyek ini.
