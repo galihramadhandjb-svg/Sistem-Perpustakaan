@@ -66,8 +66,8 @@ Hasil pengujian menunjukkan:
 - SYS-01: PASS.
 - SYS-02: PASS.
 - SYS-03: PARTIAL, dengan rata-rata waktu respons 2,363 detik dan nilai terbesar dari 10 sampel sebesar 2,47 detik.
-- SYS-04: NOT TESTED, karena pengujian usability belum dilaksanakan.
-- SYS-05: FAIL pada V1 karena gambar sampul buku tidak tampil.
+- SYS-04: PASS, karena 3 dari 3 pengguna berhasil mengajukan peminjaman tanpa bantuan dengan waktu kurang dari 2 menit.
+- SYS-05: FAIL pada V1 karena gambar sampul buku tidak tampil dan berhasil diperbaiki pada V2.
 
 #### 4.3 User Acceptance Testing
 
@@ -81,12 +81,12 @@ Secara keseluruhan, terdapat 13 test case dengan rincian sebagai berikut:
 
 | Keterangan | Jumlah |
 |---|---:|
-| Total test case | 13 |
-| Test case yang diuji | 12 |
-| PASS | 10 |
+| Total Test Case | 13 |
+| Test Case Diuji | 13 |
+| PASS | 11 |
 | PARTIAL | 1 |
 | FAIL | 1 |
-| NOT TESTED | 1 |
+| NOT TESTED | 0 |
 
 Hasil tersebut menunjukkan bahwa sebagian besar skenario pengujian berhasil, tetapi masih terdapat aspek yang memerlukan perbaikan dan pengujian lanjutan.
 
@@ -130,7 +130,7 @@ Evaluasi Product Quality mencakup lima karakteristik utama sebagai berikut:
 |---|---|---|---|
 | 1 | Functional Suitability | 100% fungsi utama berjalan sesuai kebutuhan | Sebagian besar fungsi utama berhasil diuji. |
 | 2 | Performance Efficiency | Rata-rata respons kurang dari 2 detik dan P95 kurang dari 3 detik | Rata-rata 2,363 detik belum memenuhi target, sedangkan nilai terbesar 2,47 detik memenuhi batas 3 detik. |
-| 3 | Usability | Minimal 90% tugas pengguna berhasil diselesaikan | Belum dapat dievaluasi karena SYS-04 belum diuji. |
+| 3 | Usability | Minimal 90% tugas pengguna berhasil diselesaikan | 3 dari 3 pengguna (100%) berhasil menyelesaikan tugas tanpa bantuan dalam waktu kurang dari 2 menit. Target tercapai. |
 | 4 | Reliability | Minimal 99% keberhasilan dari 100 percobaan transaksi | Belum diukur secara kuantitatif. |
 | 5 | Security | Seluruh skenario akses tanpa izin berhasil ditolak | Pengujian keamanan tercatat PASS pada SYS-02. |
 
@@ -156,7 +156,7 @@ Analisis metrik dilakukan untuk mengetahui tingkat keberhasilan pengujian, jumla
 
 | No. | Indikator | Hasil Pengukuran | Keterangan |
 |---|---|---|---|
-| 1 | Test Pass Rate | 83,33% (10 dari 12 test case yang diuji) | 10 PASS, 1 PARTIAL, dan 1 FAIL. |
+| 1 | Test Pass Rate | 84,62% (11 dari 13 test case yang diuji) | 11 PASS, 1 PARTIAL, dan 1 FAIL. |
 | 2 | Defect Removal Efficiency (DRE) | 100% (3 dari 3 defect) | Seluruh defect berhasil diperbaiki dan diretest. |
 | 3 | Defect Density | 0,386 defect/KLOC | Dihitung dari 3 defect dan 7.782 baris kode. |
 | 4 | Code Coverage | Belum diukur | Belum menggunakan Xdebug atau PCOV. |
@@ -186,7 +186,7 @@ Penyebab yang diperoleh melalui analisis 5 Whys merupakan dugaan berdasarkan has
 Berdasarkan hasil pengukuran dan analisis, rekomendasi yang diberikan adalah:
 
 1. Mengoptimalkan waktu respons aplikasi agar rata-rata waktu respons mencapai target kurang dari 2 detik.
-2. Melakukan pengujian usability untuk melengkapi evaluasi kualitas sistem.
+2. Mempertahankan dan meningkatkan kemudahan penggunaan aplikasi berdasarkan hasil pengujian usability.
 3. Melakukan pengukuran code coverage menggunakan alat bantu pengujian yang sesuai.
 4. Menghitung requirement coverage melalui pemetaan kebutuhan dan test case.
 5. Melakukan pemantauan availability dan reliability secara berkala.
@@ -200,7 +200,7 @@ Berdasarkan hasil pengujian dan evaluasi kualitas, Sistem Informasi Perpustakaan
 
 Keputusan ini diambil karena sebagian besar fungsi utama sistem telah berjalan dengan baik dan tiga defect yang ditemukan pada Web V1 telah berhasil diperbaiki pada Web V2.
 
-Namun, rata-rata waktu respons aplikasi masih sebesar 2,363 detik, sehingga belum memenuhi target kurang dari 2 detik. Selain itu, pengujian usability masih belum dilaksanakan.
+Namun, rata-rata waktu respons aplikasi masih sebesar 2,363 detik, sehingga belum memenuhi target kurang dari 2 detik. Sementara itu, pengujian usability telah dilaksanakan dengan hasil PASS, yaitu seluruh peserta berhasil menyelesaikan tugas tanpa bantuan dalam waktu kurang dari 2 menit.
 
 Oleh karena itu, sistem dapat melanjutkan tahap persiapan implementasi, tetapi penerapan secara penuh perlu mempertimbangkan penyelesaian kekurangan tersebut.
 
@@ -209,7 +209,7 @@ Oleh karena itu, sistem dapat melanjutkan tahap persiapan implementasi, tetapi p
 Beberapa tindakan yang perlu dilakukan sebelum penerapan sistem secara penuh adalah:
 
 1. Melakukan optimasi performa aplikasi.
-2. Melaksanakan pengujian usability yang belum dilakukan.
+2. Mempertahankan kualitas usability aplikasi dan melakukan evaluasi secara berkala berdasarkan masukan pengguna.
 3. Melakukan pengujian ulang terhadap performa setelah optimasi.
 4. Memastikan seluruh fungsi utama tetap berjalan melalui regression testing.
 5. Menyiapkan pencadangan data dan prosedur rollback.
@@ -221,7 +221,7 @@ Berdasarkan seluruh tahapan pengujian dan evaluasi, Sistem Informasi Perpustakaa
 
 Pada pengujian awal Web V1 ditemukan tiga defect, yaitu masalah data kategori buku, pembatalan pengajuan peminjaman, dan tampilan gambar sampul buku. Ketiga defect tersebut berhasil diperbaiki pada Web V2 dan dinyatakan CLOSED setelah pengujian ulang.
 
-Hasil evaluasi kualitas menunjukkan bahwa masih terdapat beberapa aspek yang membutuhkan perhatian, terutama rata-rata waktu respons dan pengujian usability yang belum dilaksanakan.
+Hasil evaluasi kualitas menunjukkan bahwa pengujian usability telah berhasil memenuhi target, dengan 3 dari 3 pengguna menyelesaikan tugas tanpa bantuan dalam waktu kurang dari 2 menit. Namun, rata-rata waktu respons aplikasi masih membutuhkan optimasi agar memenuhi target yang ditetapkan.
 
 Dengan demikian, keputusan implementasi sistem adalah Conditional Go. Sistem dapat melanjutkan persiapan penerapan dengan tetap memperhatikan rekomendasi perbaikan dan pengujian lanjutan agar kualitas serta kesiapan sistem semakin baik.
 

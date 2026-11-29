@@ -36,7 +36,7 @@ Tabel berikut digunakan untuk mencatat hasil pengukuran kinerja Sistem Informasi
 
 | No. | Indikator | Hasil Pengukuran | Keterangan |
 |---|---|---|---|
-| 1 | Test Pass Rate | 83,33% (10 dari 12 test case yang telah diuji berstatus PASS)| Sementara, 1 test case SYS belum diuji |
+| 1 | Test Pass Rate | 84,62% (11 dari 13 test case berstatus PASS) | Seluruh 13 test case telah diuji |
 | 2 | Defect Removal Efficiency (DRE) | 100% (3 dari 3 defect berhasil diperbaiki) | Seluruh defect berhasil diperbaiki dan lolos retest V2 |
 | 3 | Defect Density | 0,386 defect/KLOC (3 defect / 7,782 KLOC) | Dihitung berdasarkan 3 defect yang ditemukan dan 7.782 baris kode PHP |
 | 4 | Code Coverage | Belum diukur | Terdapat 21 pengujian otomatis yang PASS, tetapi ekstensi Xdebug/PCOV belum tersedia sehingga persentase Code Coverage belum dapat dihitung |

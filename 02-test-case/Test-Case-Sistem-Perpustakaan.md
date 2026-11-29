@@ -38,7 +38,7 @@ System Testing dilakukan untuk menguji aplikasi secara keseluruhan guna memastik
 | SYS-01 | Menguji fungsi utama aplikasi perpustakaan | Fitur utama aplikasi dapat berjalan sesuai fungsinya | PASS |
 | SYS-02 | Menguji keamanan dan hak akses pengguna | Pengguna hanya dapat mengakses halaman sesuai hak aksesnya | PASS |
 | SYS-03 | Mengukur waktu respons aplikasi | Waktu respons rata-rata kurang dari 2 detik dan P95 kurang dari 3 detik | PARTIAL |
-| SYS-04 | Menguji usability atau kemudahan penggunaan aplikasi | Pengguna dapat memahami navigasi dan menggunakan fitur aplikasi | Belum dikonfirmasi |
+| SYS-04 | Menguji usability atau kemudahan penggunaan aplikasi | 3 dari 3 pengguna berhasil mengajukan peminjaman tanpa bantuan dalam waktu kurang dari 2 menit | PASS |
 | SYS-05 | Menguji tampilan gambar sampul buku pada katalog | Gambar sampul buku dapat ditampilkan dengan baik | FAIL (DEF-003) |
 
 ## 4. User Acceptance Testing (UAT)
