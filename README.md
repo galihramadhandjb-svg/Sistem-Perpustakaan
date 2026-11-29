@@ -17,6 +17,17 @@ Proyek ini dibuat sebagai bagian dari tugas mata kuliah **Testing dan Implementa
 | Mata Kuliah | Testing dan Implementasi Sistem |
 | Semester | V |
 
+### Anggota Kelompok
+
+| No. | Nama | Peran |
+|---|---|---|
+| 1 | Galih Ramadhan | Owner |
+| 2 | Rizky Wahyu Saputri | Dokumentasi |
+| 3 | Zumaini Ayu Safitri | Tester |
+| 4 | Alifa Nailatul Kamila | Stakeholder |
+| 5 | Liza Hanim | Project Lead |
+| 6 | Razib Aydin Yasir | Test Planner |
+
 ## 3. Fitur Aplikasi
 
 - Autentikasi Admin, Petugas, dan Peminjam.
@@ -50,6 +61,17 @@ Dokumentasi proyek disusun dalam beberapa folder berikut:
 | `06-metrik/` | Pengukuran KPI dan evaluasi kualitas sistem |
 | `07-refleksi/` | Refleksi kegiatan pengujian |
 | `README.md` | Informasi dan panduan repository |
+
+### Dokumen Pendukung
+
+- `05-laporan/laporan-akhir.md` – Laporan akhir pengujian sistem.
+- `05-laporan/implementation-readiness-report.md` – Laporan kesiapan implementasi.
+- `05-laporan/impact-analysis-regression.md` – Analisis dampak dan hasil regression testing.
+- `05-laporan/user-guide.md` – Panduan penggunaan sistem.
+- `05-laporan/panduan-penggunaan-web.md` – Panduan penggunaan aplikasi berbasis web.
+- `06-metrik/kpi-dashboard.md` – Dashboard hasil pengukuran KPI.
+- `06-metrik/quality-checklist.md` – Checklist evaluasi kualitas ISO/IEC 25010.
+- `07-refleksi/refleksi-gibbs.md` – Refleksi kegiatan pengujian.
 
 ### Bukti Pengujian
 
