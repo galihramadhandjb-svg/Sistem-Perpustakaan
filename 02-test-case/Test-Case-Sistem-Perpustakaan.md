@@ -41,11 +41,6 @@ System Testing dilakukan untuk menguji aplikasi secara keseluruhan guna memastik
 | SYS-04 | Menguji usability atau kemudahan penggunaan aplikasi | Pengguna dapat memahami navigasi dan menggunakan fitur aplikasi | Belum dikonfirmasi |
 | SYS-05 | Menguji tampilan gambar sampul buku pada katalog | Gambar sampul buku dapat ditampilkan dengan baik | FAIL (DEF-003) |
 
-**Catatan:**
-- SYS-03 memperoleh rata-rata waktu respons 2,363 detik dan nilai tertinggi dari 10 sampel sebesar 2,47 detik. Rata-rata belum memenuhi target, sedangkan nilai tertinggi masih di bawah 3 detik.
-- SYS-04 perlu dikonfirmasi berdasarkan hasil pengujian usability. 
-- SYS-05 menemukan defect DEF-003 pada V1. Perbaikan dilakukan pada V2 dan berhasil melewati retest.
-
 ## 4. User Acceptance Testing (UAT)
 
 User Acceptance Testing dilakukan untuk memastikan aplikasi Sistem Informasi Perpustakaan telah memenuhi kebutuhan pengguna dan dapat digunakan sesuai tujuan pengembangannya.

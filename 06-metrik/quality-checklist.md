@@ -18,7 +18,7 @@ Tujuan pembuatan Quality Checklist adalah:
 | No. | Karakteristik | Indikator Pengukuran | Target SMART |
 |---|---|---|---|
 | 1 | Functional Suitability | Persentase fungsi aplikasi yang berjalan sesuai kebutuhan | 100% fungsi utama yang diuji berjalan sesuai test case. |
-| 2 | Performance Efficiency | Rata-rata waktu respons dan persentil ke-95 (p95) | Rata-rata waktu respons dan p95 kurang dari 3 detik pada pengujian kinerja. |
+| 2 | Performance Efficiency | Rata-rata waktu respons dan persentil ke-95 (p95) | Rata-rata waktu respons kurang dari 2 detik dan p95 kurang dari 3 detik pada pengujian kinerja. |
 | 3 | Usability | Persentase keberhasilan pengguna dalam menyelesaikan tugas | Minimal 90% tugas pengujian berhasil diselesaikan pengguna. |
 | 4 | Reliability | Persentase transaksi yang berhasil diproses tanpa kegagalan | Minimal 99% dari 100 percobaan transaksi berhasil tanpa error. |
 | 5 | Security | Persentase skenario akses tidak sah yang berhasil ditolak | 100% skenario akses tidak sah yang diuji berhasil ditolak sistem. |
@@ -37,7 +37,7 @@ Metode pengukuran yang digunakan dalam evaluasi kualitas aplikasi adalah sebagai
 
 Persentase fungsi berhasil = (Jumlah fungsi yang berhasil / Jumlah seluruh fungsi yang diuji) × 100%.
 
-**B. **Performance Efficiency (Efisiensi Kinerja)**
+**B. Performance Efficiency (Efisiensi Kinerja)**
 
 - Indikator 1: Rata-rata waktu respons aplikasi.
 - Target SMART: Rata-rata waktu respons kurang dari 2 detik berdasarkan 10 kali pengujian menggunakan Chrome DevTools Network.
@@ -55,4 +55,16 @@ Persentase keberhasilan transaksi = (Jumlah transaksi berhasil / Jumlah seluruh 
 
 **E. Security**
 
-Persentase penolakan akses tidak
+Persentase penolakan akses tidak sah = (Jumlah skenario akses tidak sah yang berhasil ditolak / Jumlah seluruh skenario akses tidak sah yang diuji) × 100%.
+
+**F. Effectiveness (Quality in Use)**
+
+Persentase keberhasilan pengguna = (Jumlah tugas yang berhasil diselesaikan dengan benar / Jumlah seluruh tugas yang diberikan) × 100%.
+
+### 6. Kesimpulan
+
+Quality Checklist ini digunakan sebagai acuan untuk mengevaluasi kualitas aplikasi Sistem Informasi Perpustakaan berdasarkan karakteristik ISO/IEC 25010.
+
+Evaluasi mencakup lima karakteristik Product Quality, yaitu Functional Suitability, Performance Efficiency, Usability, Reliability, dan Security, serta satu karakteristik Quality in Use, yaitu Effectiveness.
+
+Hasil pengukuran digunakan untuk mengetahui tingkat kualitas aplikasi, mengidentifikasi kekurangan, dan menentukan perbaikan yang diperlukan sebelum aplikasi diterapkan secara penuh.

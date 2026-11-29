@@ -36,7 +36,7 @@ Tabel berikut digunakan untuk mencatat hasil pengukuran kinerja Sistem Informasi
 
 | No. | Indikator | Hasil Pengukuran | Keterangan |
 |---|---|---|---|
-| 1 | Test Pass Rate | 100% (11 dari 11 test case yang telah dijalankan) | Sementara, 2 test case SYS belum diuji |
+| 1 | Test Pass Rate | 83,33% (10 dari 12 test case yang telah diuji berstatus PASS)| Sementara, 1 test case SYS belum diuji |
 | 2 | Defect Removal Efficiency (DRE) | 100% (3 dari 3 defect berhasil diperbaiki) | Seluruh defect berhasil diperbaiki dan lolos retest V2 |
 | 3 | Defect Density | 0,386 defect/KLOC (3 defect / 7,782 KLOC) | Dihitung berdasarkan 3 defect yang ditemukan dan 7.782 baris kode PHP |
 | 4 | Code Coverage | Belum diukur | Terdapat 21 pengujian otomatis yang PASS, tetapi ekstensi Xdebug/PCOV belum tersedia sehingga persentase Code Coverage belum dapat dihitung |
@@ -97,8 +97,6 @@ Analisis Pareto dilakukan untuk mengetahui jenis defect yang ditemukan selama pe
 | **Total** | | **3** | **100%** | **100%** |
 
 Berdasarkan hasil analisis, ketiga jenis defect memiliki jumlah yang sama, yaitu masing-masing satu defect. Tidak terdapat satu jenis defect yang mendominasi permasalahan sistem.
-
-Seluruh defect tersebut telah diperbaiki pada V2 dan berhasil melewati pengujian ulang (retest).
 
 Seluruh defect telah diperbaiki pada aplikasi Web V2 dan berhasil melalui pengujian ulang.
 
@@ -176,21 +174,3 @@ Hasil pengujian performa menunjukkan bahwa rata-rata waktu respons aplikasi sebe
 Oleh karena itu, optimasi performa aplikasi, khususnya pada waktu respons rata-rata, menjadi prioritas perbaikan berikutnya.
 
 Rekomendasi ini diharapkan dapat meningkatkan kualitas, keandalan, dan kenyamanan penggunaan Sistem Informasi Perpustakaan.
-### 8.2 Rekomendasi Perbaikan
-
-Berdasarkan hasil pengukuran dan evaluasi KPI, terdapat beberapa rekomendasi perbaikan untuk meningkatkan kualitas Sistem Informasi Perpustakaan, yaitu:
-
-1. **Peningkatan Performa Aplikasi**  
-   Melakukan optimasi pada proses pemuatan halaman, query database, dan pemrosesan data agar rata-rata waktu respons dapat mencapai target kurang dari 2 detik.
-
-2. **Mempertahankan Performa Respons**  
-   Mempertahankan hasil pengujian waktu respons terbesar sebesar 2,47 detik agar tetap berada di bawah target 3 detik.
-
-3. **Peningkatan Pengukuran Kualitas Sistem**  
-   Melengkapi pengukuran Availability/Reliability dan Code Coverage agar kualitas sistem dapat dinilai secara lebih akurat.
-
-4. **Pengujian Ulang Setelah Perbaikan**  
-   Melakukan pengujian ulang terhadap fitur yang mengalami perbaikan untuk memastikan tidak muncul defect baru.
-
-5. **Pemantauan Kualitas Sistem**  
-   Melakukan pemantauan secara berkala terhadap performa aplikasi, fungsi sistem, dan kestabilan layanan agar sistem tetap berjalan dengan baik.

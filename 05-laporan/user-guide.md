@@ -45,7 +45,14 @@ Dashboard merupakan halaman utama yang menampilkan informasi dan menu pengelolaa
 3. Pilih buku yang akan dipinjam.
 4. Simpan transaksi peminjaman.
 
-#### 3.6 Pengembalian Buku
+#### 3.6 Pembatalan Pengajuan Peminjaman
+
+1. Buka halaman pengajuan peminjaman.
+2. Pilih pengajuan peminjaman yang ingin dibatalkan.
+3. Klik tombol pembatalan jika tersedia.
+4. Pastikan status pengajuan berubah sesuai proses pembatalan.
+
+#### 3.7 Pengembalian Buku
 
 1. Buka menu pengembalian.
 2. Cari data transaksi peminjaman.

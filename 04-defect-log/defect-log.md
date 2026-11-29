@@ -11,9 +11,9 @@ Dokumen ini digunakan untuk mencatat defect, proses perbaikan, dan hasil penguji
 
 | ID Defect | Modul/Kategori | Deskripsi Defect | Terkait TC | Severity | Penanggung Jawab | Versi Ditemukan | Versi Perbaikan | Status |
 |---|---|---|---|---|---|---|---|---|
-| DEF-001 | Kategori Buku | Kategori religi dan biografi tidak memiliki data buku. | TC-12 | Medium | Galih | V1 | V2 | Fixed |
-| DEF-002 | Peminjaman | Pengajuan peminjaman yang sudah dilakukan tidak dapat dibatalkan. | TC-13 | Medium | Galih | V1 | V2 | Fixed |
-| DEF-003 | Katalog Buku | Gambar sampul buku tidak tampil pada daftar buku dan katalog. | TC-14 | Low | Galih | V1 | V2 | Fixed |
+| DEF-001 | Kategori Buku | Kategori religi dan biografi tidak memiliki data buku. | TC-12 | Medium | Galih | V1 | V2 | Closed |
+| DEF-002 | Peminjaman | Pengajuan peminjaman yang sudah dilakukan tidak dapat dibatalkan. | TC-13 | Medium | Galih | V1 | V2 | Closed |
+| DEF-003 | Katalog Buku | Gambar sampul buku tidak tampil pada daftar buku dan katalog. | TC-14 | Low | Galih | V1 | V2 | Closed |
 
 ### 3. Detail Perbaikan Defect
 
@@ -63,7 +63,7 @@ Dokumen ini digunakan untuk mencatat defect, proses perbaikan, dan hasil penguji
 
 Berdasarkan hasil pengujian aplikasi Web V1, ditemukan tiga defect yang terdiri dari dua defect dengan severity Medium dan satu defect dengan severity Low. Ketiga defect tersebut telah diperbaiki pada aplikasi Web V2.
 
-Pengujian ulang perlu dilakukan untuk memastikan bahwa seluruh perbaikan berjalan sesuai harapan dan tidak menimbulkan masalah baru.
+Pengujian ulang telah dilakukan pada aplikasi Web V2. Hasil retest menunjukkan bahwa seluruh defect berhasil diperbaiki dan dinyatakan CLOSED.
 
 ### 7. Hasil Pengujian Ulang (Retest)
 
