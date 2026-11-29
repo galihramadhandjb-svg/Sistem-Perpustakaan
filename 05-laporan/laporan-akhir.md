@@ -144,7 +144,9 @@ Berdasarkan hasil pengujian, tiga skenario UAT telah tercatat PASS. Namun, perse
 
 #### 6.3 Kesimpulan Evaluasi Kualitas
 
-Berdasarkan hasil evaluasi, Sistem Informasi Perpustakaan telah menunjukkan hasil yang baik pada sebagian besar fungsi utama dan pengujian keamanan. Namun, masih terdapat beberapa aspek yang belum memenuhi target atau belum diukur, terutama rata-rata waktu respons, usability, reliability, dan efektivitas pengguna.
+Berdasarkan hasil evaluasi, Sistem Informasi Perpustakaan telah menunjukkan hasil yang baik pada sebagian besar fungsi utama, pengujian keamanan, dan aspek usability. Hasil pengujian usability menunjukkan bahwa 3 dari 3 pengguna berhasil menyelesaikan tugas tanpa bantuan dalam waktu kurang dari 2 menit, sehingga target usability telah tercapai.
+
+Namun, masih terdapat aspek yang perlu ditingkatkan, terutama rata-rata waktu respons yang belum memenuhi target kurang dari 2 detik. Selain itu, aspek reliability dan efektivitas pengguna belum diukur secara kuantitatif.
 
 Oleh karena itu, hasil evaluasi kualitas digunakan sebagai dasar dalam menentukan kesiapan implementasi dan menyusun rekomendasi perbaikan sistem.
 

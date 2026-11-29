@@ -19,6 +19,8 @@ Setelah beberapa masalah berhasil diperbaiki dan pengujian ulang menunjukkan has
 
 ### 3. Evaluation (Evaluasi)
 
+### 3. Evaluation (Evaluasi)
+
 Secara keseluruhan, kegiatan pengujian memberikan hasil yang cukup baik. Pengujian integrasi dan beberapa pengujian sistem menunjukkan bahwa fungsi utama aplikasi dapat berjalan dengan baik.
 
 Beberapa kelebihan kegiatan ini adalah:
@@ -28,7 +30,7 @@ Beberapa kelebihan kegiatan ini adalah:
 4. Pengujian ulang dilakukan untuk memastikan perbaikan berhasil.
 5. Dokumentasi pengujian disusun sebagai bukti pelaksanaan kegiatan.
 
-Namun, masih terdapat beberapa kekurangan, yaitu pengujian usability belum dilaksanakan, pengukuran code coverage belum dilakukan, dan rata-rata waktu respons aplikasi sebesar 2,363 detik belum mencapai target kurang dari 2 detik.
+Namun, masih terdapat beberapa kekurangan, yaitu pengukuran code coverage belum dilakukan, pemetaan requirement coverage masih perlu diverifikasi, dan rata-rata waktu respons aplikasi sebesar 2,363 detik belum mencapai target kurang dari 2 detik. Sementara itu, pengujian usability telah dilaksanakan dengan hasil 3 dari 3 pengguna berhasil menyelesaikan tugas tanpa bantuan dalam waktu kurang dari 2 menit.
 
 ### 4. Analysis (Analisis)
 
@@ -46,16 +48,16 @@ Dari kegiatan ini dapat disimpulkan bahwa pengujian perangkat lunak merupakan ta
 
 Kegiatan ini juga memberikan pemahaman mengenai penggunaan test case, defect log, pengujian ulang, evaluasi kualitas ISO/IEC 25010, serta penyusunan keputusan implementasi.
 
-Berdasarkan hasil evaluasi, aplikasi Sistem Informasi Perpustakaan memperoleh keputusan Conditional Go karena masih terdapat aspek yang perlu ditingkatkan, terutama rata-rata waktu respons dan pengujian usability yang belum dilaksanakan.
+Berdasarkan hasil evaluasi, aplikasi Sistem Informasi Perpustakaan memperoleh keputusan Conditional Go karena masih terdapat aspek yang perlu ditingkatkan, terutama rata-rata waktu respons yang belum memenuhi target kurang dari 2 detik. Pengujian usability telah dilaksanakan dan memperoleh hasil PASS, yaitu 3 dari 3 pengguna berhasil menyelesaikan tugas tanpa bantuan dalam waktu kurang dari 2 menit.
 
 ### 6. Action Plan (Rencana Tindakan)
 
 Untuk meningkatkan kualitas sistem dan pelaksanaan pengujian berikutnya, beberapa rencana tindakan yang dapat dilakukan adalah:
 
-1. Melakukan pengujian usability agar kemudahan penggunaan sistem dapat dievaluasi.
-2. Mengoptimalkan waktu respons aplikasi agar mencapai target kurang dari 2 detik.
-3. Melakukan pengukuran code coverage menggunakan alat bantu yang sesuai.
-4. Melengkapi pemetaan antara kebutuhan sistem dan test case.
+1. Mengoptimalkan waktu respons aplikasi agar mencapai target kurang dari 2 detik.
+2. Melakukan pengukuran code coverage menggunakan alat bantu yang sesuai.
+3. Melengkapi pemetaan antara kebutuhan sistem dan test case.
+4. Melakukan evaluasi usability secara berkala untuk mempertahankan kemudahan penggunaan sistem.
 5. Melakukan regression testing setiap kali terdapat perubahan atau perbaikan sistem.
 6. Memperbarui dokumentasi dan bukti pengujian secara teratur.
 7. Melakukan pemantauan sistem setelah implementasi untuk mengetahui kemungkinan masalah baru.
